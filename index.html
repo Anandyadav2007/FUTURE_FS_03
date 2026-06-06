@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anand Fitness Gym</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">ANAND FITNESS</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#trainers">Trainers</a>
+            <a href="#plans">Plans</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>Transform Your Body</h1>
+        <p>Train Hard • Stay Fit • Live Strong</p>
+        <a href="#contact" class="btn">Join Now</a>
+    </section>
+
+    <section id="about">
+        <h2>About Us</h2>
+        <p>
+            Anand Fitness Gym provides modern equipment,
+            expert trainers and customized fitness plans
+            to help members achieve their fitness goals.
+        </p>
+    </section>
+
+    <section id="services">
+        <h2>Our Services</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <i class="fas fa-dumbbell"></i>
+                <h3>Weight Training</h3>
+            </div>
+
+            <div class="card">
+                <i class="fas fa-heartbeat"></i>
+                <h3>Cardio Training</h3>
+            </div>
+
+            <div class="card">
+                <i class="fas fa-user"></i>
+                <h3>Personal Training</h3>
+            </div>
+
+            <div class="card">
+                <i class="fas fa-fire"></i>
+                <h3>Fat Loss Program</h3>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="trainers">
+        <h2>Expert Trainers</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Rahul Singh</h3>
+                <p>Certified Trainer</p>
+                <p>5+ Years Experience</p>
+            </div>
+
+            <div class="card">
+                <h3>Aman Yadav</h3>
+                <p>Strength Coach</p>
+                <p>4+ Years Experience</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="plans">
+        <h2>Membership Plans</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Basic</h3>
+                <h2>₹999</h2>
+                <p>1 Month</p>
+            </div>
+
+            <div class="card">
+                <h3>Standard</h3>
+                <h2>₹2499</h2>
+                <p>3 Months</p>
+            </div>
+
+            <div class="card">
+                <h3>Premium</h3>
+                <h2>₹7999</h2>
+                <p>12 Months</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="gallery">
+        <h2>Gallery</h2>
+
+        <div class="gallery">
+            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=600">
+            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600">
+            <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=600">
+        </div>
+    </section>
+
+    <section id="bmi">
+        <h2>BMI Calculator</h2>
+
+        <input type="number" id="weight" placeholder="Weight (kg)">
+        <input type="number" id="height" placeholder="Height (cm)">
+
+        <button onclick="calculateBMI()">Calculate BMI</button>
+
+        <h3 id="result"></h3>
+    </section>
+
+    <section id="testimonials">
+        <h2>What Members Say</h2>
+
+        <div class="cards">
+            <div class="card">
+                ⭐⭐⭐⭐⭐
+                <p>Best gym in the area.</p>
+            </div>
+
+            <div class="card">
+                ⭐⭐⭐⭐⭐
+                <p>Excellent trainers and equipment.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Email" required>
+            <input type="tel" placeholder="Phone Number" required>
+            <textarea placeholder="Message"></textarea>
+            <button type="submit">Send Inquiry</button>
+        </form>
+
+        <p>📍 Varanasi, Uttar Pradesh</p>
+        <p>📞 +91 9876543210</p>
+    </section>
+
+    <a href="https://wa.me/919876543210" class="whatsapp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
